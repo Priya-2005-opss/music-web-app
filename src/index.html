@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center bg-gray-800 px-6 py-4">
+        <div class="flex items-center space-x-3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToXLM9gUZn6P6GxKMfjyIac2rHsXm2QmKoUA&s" alt="Logo" class="w-10">
+            <h1 class="text-xl font-bold">Music Studio</h1>
+        </div>
+        <div class="space-x-4">
+            <a href="#" class="bg-blue-600 text-white font-bold px-4 py-2 rounded-lg shadow-md hover:bg-blue-700 focus:ring-4 focus:ring-blue-300">
+                Home
+            </a>
+            <a href="#" class="hover:text-blue-300">Login</a>
+            <a href="#" class="hover:text-blue-300">Register</a>
+        </div>
+    </nav>
+
+    <div class="flex">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-gray-800 h-screen p-5 space-y-6">
+            <h2 class="text-xl font-bold mb-3">Explore</h2>
+            <nav class="space-y-4">
+                <a href="#" class="flex items-center space-x-2 hover:text-blue-300">
+                    🔥 <span>Popular Albums</span>
+                </a>
+                <a href="#" class="flex items-center space-x-2 hover:text-blue-300">
+                    ❤ <span>Only for You</span>
+                </a>
+                <a href="#" class="flex items-center space-x-2 hover:text-blue-300">
+                    🎤 <span>Popular Artists</span>
+                </a>
+                <a href="#" class="flex items-center space-x-2 hover:text-blue-300">
+                    🎵 <span>Trending Songs</span>
+                </a>
+                <a href="#" class="flex items-center space-x-2 hover:text-blue-300">
+                    📻 <span>Radio Stations</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-6">
+            <!-- Popular Albums Collection -->
+            <section>
+                <h2 class="text-2xl font-bold flex items-center mb-4">🎶 Popular Albums Collection</h2>
+                <div class="flex space-x-4 overflow-x-auto">
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./aashiqui.jpg" class="rounded-md">
+                        <p class="mt-2 text-center">Aashiqui 2</p>
+                    </div>
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./half girlfriend.jpeg" class="rounded-md">
+                        <p class="mt-2 text-center">Half Girlfriend</p>
+                    </div>
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./kabir.jpeg" class="rounded-md">
+                        <p class="mt-2 text-center">Kabir Singh</p>
+                    </div>
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./rocky.jpeg" class="rounded-md">
+                        <p class="mt-2 text-center">Rockstar</p>
+                    </div>
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./jab we met.jpeg" class="rounded-md">
+                        <p class="mt-2 text-center">Jab We Met</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Picked Only for You -->
+            <section class="mt-8">
+                <h2 class="text-2xl font-bold flex items-center mb-4">🎵 Picked Only for You</h2>
+                <div class="flex space-x-4 overflow-x-auto">
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./kaise.jpeg" class="rounded-md">
+                        <p class="mt-2 text-center">Kaise Hua</p>
+                    </div>
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./baarish.jpeg" class="rounded-md">
+                        <p class="mt-2 text-center">Baarish</p>
+                    </div>
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./phirse.jpeg" class="rounded-md">
+                        <p class="mt-2 text-center">Phir Se Ud Chala</p>
+                    </div>
+                    <div class="bg-gray-700 p-3 rounded-lg w-40">
+                        <img src="./aujahi.jpeg" class="rounded-md">
+                        <p class="mt-2 text-center">Auja Hi Mauja</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
